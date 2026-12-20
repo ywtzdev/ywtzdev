@@ -12,7 +12,7 @@ Backend and Android engineer, based in Kuala Lumpur. I build ride-hailing system
   - Deploys back up the database first and roll back on their own.
 - **[Mingalarpar Taxi](https://github.com/ywtzdev/taxi-platform/tree/main/case-studies/mingalarpar)**: a sister product on the same platform (9,900+ orders, 70 shared backend modules), with vehicle classes, independent scheduled/regular dispatch lanes, an SOS channel, coin rewards and automatic order recovery.
   - Its own server and database, so one product's incident can't touch the other.
-  - 777 Android unit tests (`:core` 91, Call Me 365, Mingalarpar 321) plus PostgreSQL 16 backend integration suites.
+  - 788 Android unit tests (`:core` 96, Call Me 367, Mingalarpar 325) plus PostgreSQL 16 backend integration suites.
 
 **[pg-lease-queue](https://github.com/ywtzdev/pg-lease-queue)**: the platform's job-queue design, published as a small open-source library. It is a durable queue in PostgreSQL with `SKIP LOCKED` claims, per-attempt lease tokens and `NOTIFY` wake-up, tested on Postgres 13 and 16.
 
